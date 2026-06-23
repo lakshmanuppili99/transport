@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Active Fleet Catalog</title>
+<link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+<header class="main-header">
+<div class="brand">
+<div class="brand-mark">
+<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="2" y="11" width="20" height="3" rx="1" fill="#fff"/>
+<rect x="2" y="16" width="14" height="3" rx="1" fill="#fff" opacity="0.6"/>
+<rect x="2" y="6" width="9" height="3" rx="1" fill="#fff" opacity="0.6"/>
+</svg>
+</div>
+<div class="header-text">
+<h1>Vehicle Registration &amp; Fleet Management</h1>
+<p class="header-desc">View, search and manage all registered vehicles.</p>
+</div>
+</div>
+<nav class="main-nav">
+<a href="./dashboard.html" class="nav-btn">Dashboard</a>
+<a href="Vehicle-registration.html" class="nav-btn">Vehicle Registration</a>
+<a href="fleet-catalog.html" class="nav-btn active">Active Fleet Catalog</a>
+</nav>
+</header>
+ 
+    <div class="container">
+ 
+        <section id="summary" class="summary-section">
+<div class="summary-card">
+<span class="summary-label">Total Vehicles</span>
+<span class="summary-value" id="total-count">0</span>
+</div>
+<div class="summary-card accent-active">
+<span class="summary-label">Active</span>
+<span class="summary-value" id="active-count">0</span>
+</div>
+<div class="summary-card accent-inservice">
+<span class="summary-label">In Service</span>
+<span class="summary-value" id="inservice-count">0</span>
+</div>
+<div class="summary-card accent-retired">
+<span class="summary-label">Retired</span>
+<span class="summary-value" id="retired-count">0</span>
+</div>
+</section>
+ 
+        <section class="filter-section">
+<input type="text" id="search-input" placeholder="Search by vehicle number or model">
+<select id="status-filter">
+<option value="ALL">All Status</option>
+<option value="ACTIVE">ACTIVE</option>
+<option value="IN_SERVICE">IN_SERVICE</option>
+<option value="RETIRED">RETIRED</option>
+</select>
+<select id="sort-select">
+<option value="none">Sort By</option>
+<option value="number-asc">Vehicle Number A-Z</option>
+<option value="capacity-asc">Capacity Low to High</option>
+<option value="capacity-desc">Capacity High to Low</option>
+</select>
+</section>
+ 
+        <section class="table-section">
+<h2>Active Fleet Catalog</h2>
+<table>
+<thead>
+<tr>
+<th>Vehicle Number</th>
+<th>Model</th>
+<th>Capacity (kg)</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="vehicle-list"></tbody>
+</table>
+</section>
+</div>
+ 
+    <div id="quick-update-modal" class="modal-overlay">
+<div class="modal-box">
+<h3>Quick Update</h3>
+<div class="form-group">
+<label for="modal-capacity">Capacity (kg)</label>
+<input type="number" id="modal-capacity">
+</div>
+<div class="form-group">
+<label for="modal-status">Status</label>
+<select id="modal-status">
+<option value="ACTIVE">ACTIVE</option>
+<option value="IN_SERVICE">IN_SERVICE</option>
+<option value="RETIRED">RETIRED</option>
+</select>
+</div>
+<div class="form-buttons">
+<button type="button" id="modal-save-btn" class="btn btn-success">Save</button>
+<button type="button" id="modal-cancel-btn" class="btn btn-secondary">Cancel</button>
+</div>
+</div>
+</div>
+ 
+    <script src="../js/fleet-catalog.js"></script>
+</body>
+</html>
+ 
+ 

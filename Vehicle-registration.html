@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vehicle Registration</title>
+<link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+<header class="main-header">
+<div class="brand">
+<div class="brand-mark">
+<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="2" y="11" width="20" height="3" rx="1" fill="#fff"/>
+<rect x="2" y="16" width="14" height="3" rx="1" fill="#fff" opacity="0.6"/>
+<rect x="2" y="6" width="9" height="3" rx="1" fill="#fff" opacity="0.6"/>
+</svg>
+</div>
+<div class="header-text">
+<h1>Vehicle Registration &amp; Fleet Management</h1>
+<p class="header-desc">Register vehicles and manage your fleet records in one place.</p>
+</div>
+</div>
+<nav class="main-nav">
+<a href="./dashboard.html" class="nav-btn">Dashboard</a>
+<a href="Vehicle-registration.html" class="nav-btn active">Vehicle Registration</a>
+<a href="fleet-catalog.html" class="nav-btn">Active Fleet Catalog</a>
+</nav>
+</header>
+ 
+    <div class="container">
+<div class="page-layout">
+<section class="form-panel">
+<h2 id="form-title">Register New Vehicle</h2>
+<form id="vehicle-form">
+<div class="form-group">
+<label for="vehicle-number">Vehicle Number</label>
+<input type="text" id="vehicle-number" required placeholder="e.g. TRK-2026-01">
+</div>
+<div class="form-group">
+<label for="vehicle-model">Vehicle Model</label>
+<input type="text" id="vehicle-model" required placeholder="e.g. Ford Transit">
+</div>
+<div class="form-group">
+<label for="vehicle-capacity">Vehicle Capacity (kg)</label>
+<input type="number" id="vehicle-capacity" required placeholder="e.g. 3500">
+</div>
+<div class="form-group">
+<label for="vehicle-status">Vehicle Status</label>
+<select id="vehicle-status">
+<option value="ACTIVE">ACTIVE</option>
+<option value="IN_SERVICE">IN_SERVICE</option>
+<option value="RETIRED">RETIRED</option>
+</select>
+</div>
+ 
+                    <p id="form-message" class="form-message"></p>
+ 
+                    <div class="form-buttons">
+<button type="submit" id="submit-btn" class="btn btn-success">Save Vehicle</button>
+<button type="button" id="cancel-btn" class="btn btn-secondary">Cancel</button>
+</div>
+</form>
+</section>
+ 
+            <section class="image-panel">
+<img src="https://images.unsplash.com/photo-1775865937358-c7d2972e78ec?auto=format&fit=crop&w=900&q=80%22 alt="Fleet of corporate vehicles parked in a row">
+<div class="image-caption">
+<p class="eyebrow">Fleet Operations</p>
+<p>Centralized records for every vehicle in your fleet.</p>
+</div>
+</section>
+</div>
+</div>
+ 
+    <script src="../js/index.js"></script>
+</body>
+</html>
+ 

@@ -1,0 +1,65 @@
+{
+  "vehicles": [
+    {
+      "id": "4",
+      "vehicleNumber": "TRK-2026-04",
+      "model": "Kenworth T680",
+      "capacity": 16500,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "5",
+      "vehicleNumber": "VAN-2026-05",
+      "model": "Mercedes-Benz Sprinter",
+      "capacity": 4000,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "6",
+      "vehicleNumber": "TRK-2026-06",
+      "model": "Peterbilt 579",
+      "capacity": 17000,
+      "status": "IN_SERVICE"
+    },
+    {
+      "id": "7",
+      "vehicleNumber": "VAN-2026-07",
+      "model": "Chevrolet Express 3500",
+      "capacity": 3800,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "8",
+      "vehicleNumber": "TRK-2026-08",
+      "model": "Mack Anthem",
+      "capacity": 15500,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "9",
+      "vehicleNumber": "VAN-2026-09",
+      "model": "RAM ProMaster 2500",
+      "capacity": 3600,
+      "status": "RETIRED"
+    },
+    {
+      "id": "10",
+      "vehicleNumber": "TRK-2026-10",
+      "model": "International LT Series",
+      "capacity": 16000,
+      "status": "IN_SERVICE"
+    },
+    {
+      "vehicleNumber": "4567",
+      "model": "vkp;ljbh",
+      "capacity": 234567890,
+      "status": "IN_SERVICE",
+      "id": "nJvgHBevEmo"
+    }
+  ],
+  "drivers": [],
+  "trips": [],
+  "maintenanceRecords": [],
+  "fuelEntries": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
